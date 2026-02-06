@@ -1,1 +1,2 @@
 # taller-informatico-scrum
+recepcion
